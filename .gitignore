@@ -1,0 +1,14 @@
+# Windows thumbnail cache files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Folder config file
+[Dd]esktop.ini
+
+# Edit/IDE config files
+.vscode/
+.idea/
+
+# Local server log or temp files
+*.log

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Paceña en Lata – La cerveza del Carnaval de Bolivia. Conoce todas las variedades, precios y el espíritu carnavalero."/>
+  <title>Paceña 🍺 La Cerveza del Carnaval</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <canvas id="confettiCanvas"></canvas>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo"><span>🍺</span> PACEÑA</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#latas">Nuestras Latas</a></li>
+      <li><a href="#carnaval">Carnaval</a></li>
+      <li><a href="#pepino">El Pepino</a></li>
+      <li><a href="#combo">Combos</a></li>
+      <li><a href="#edad" class="nav-cta">+18</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menú"><span></span><span></span><span></span></button>
+  </nav>
+
+  <!-- AGE GATE -->
+  <div class="age-gate" id="ageGate">
+    <div class="age-gate-card">
+      <div class="age-pepinos">🎭 🍺 🎭</div>
+      <h2>PACEÑA</h2>
+      <p>La cerveza del carnaval boliviano</p>
+      <p class="age-question">¿Eres mayor de 18 años?</p>
+      <div class="age-buttons">
+        <button class="btn btn-golden" id="ageYes">Sí, ¡a celebrar!</button>
+        <button class="btn btn-outline" id="ageNo">No</button>
+      </div>
+      <span class="age-small">Bebe con responsabilidad 🎊</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="inicio">
+    <div class="hero-serpentinas">
+      <div class="serpentina s1"></div><div class="serpentina s2"></div>
+      <div class="serpentina s3"></div><div class="serpentina s4"></div>
+      <div class="serpentina s5"></div><div class="serpentina s6"></div>
+    </div>
+    <div class="hero-floating">
+      <span class="fl" style="--d:0s;--x:8%;--y:18%">🎭</span>
+      <span class="fl" style="--d:.6s;--x:88%;--y:12%">🎊</span>
+      <span class="fl" style="--d:1.2s;--x:12%;--y:78%">🤡</span>
+      <span class="fl" style="--d:1.8s;--x:90%;--y:72%">🎺</span>
+      <span class="fl" style="--d:2.4s;--x:50%;--y:6%">🥁</span>
+      <span class="fl" style="--d:3s;--x:4%;--y:48%">💃</span>
+      <span class="fl" style="--d:3.5s;--x:75%;--y:40%">🍺</span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🎭 Carnaval de La Paz 2026 🎭</div>
+      <h1 class="hero-title">
+        <span class="line-1">PACEÑA</span>
+        <span class="line-2">EN LATA</span>
+        <span class="line-3">¡SALUD CARNAVAL!</span>
+      </h1>
+      <p class="hero-desc">La cerveza que acompaña cada comparsa, cada pepinada y cada brindis carnavalero. ¡Helada en lata, como manda la tradición!</p>
+      <div class="hero-buttons">
+        <a href="#latas" class="btn btn-golden" id="hero-btn-1">🍺 Ver Latas y Precios</a>
+        <a href="#carnaval" class="btn btn-outline" id="hero-btn-2">🎭 Carnaval Paceña</a>
+      </div>
+    </div>
+    <div class="hero-image-wrapper">
+      <div class="hero-image-glow"></div>
+      <img src="assets/hero_beer_pouring.png" alt="Paceña Carnaval" class="hero-image" id="heroMainImg"/>
+      <div class="hero-image-badge">🍻 ¡Salud Bolivia!</div>
+    </div>
+    <div class="scroll-indicator"><div class="scroll-dot"></div><span>Baja por más</span></div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>🍺 PACEÑA EN LATA</span><span>🎭 CARNAVAL PACEÑO</span>
+      <span>🤡 PEPINADA 2026</span><span>💃 MORENADA</span>
+      <span>🎺 CAPORALES</span><span>👿 DIABLADA</span>
+      <span>🥂 ¡SALUD!</span><span>🎊 SERPENTINAS Y ESPUMA</span>
+      <span>🍺 PACEÑA EN LATA</span><span>🎭 CARNAVAL PACEÑO</span>
+      <span>🤡 PEPINADA 2026</span><span>💃 MORENADA</span>
+      <span>🎺 CAPORALES</span><span>👿 DIABLADA</span>
+      <span>🥂 ¡SALUD!</span><span>🎊 SERPENTINAS Y ESPUMA</span>
+    </div>
+  </div>
+
+  <!-- LATAS -->
+  <section class="section" id="latas">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge" style="--bc:#FFD700">🍺 Catálogo</div>
+        <h2 class="section-title">Nuestras <span class="grad-yellow">Latas</span></h2>
+        <p class="section-sub">Las dos Paceñas que no pueden faltar en tu carnaval. ¡Heladas en lata!</p>
+      </div>
+      <div class="latas-grid two-cols">
+        <!-- LATA ORIGINAL -->
+        <div class="lata-card" id="lata-1" style="--ac:#FFD700">
+          <div class="lata-ribbon">⭐ Clásica</div>
+          <div class="lata-img-wrap">
+            <div class="lata-glow" style="--gc:#FFD700"></div>
+            <img src="assets/lata_original.png" alt="Paceña Original Lata" class="lata-img"/>
+          </div>
+          <h3>Paceña Original</h3>
+          <div class="lata-type">Lager Pilsener · 473ml</div>
+          <div class="lata-specs">
+            <div class="lata-spec"><span>Alcohol</span><strong>5.0%</strong></div>
+            <div class="lata-spec"><span>Amargor</span>
+              <div class="spec-dots"><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+            </div>
+            <div class="lata-spec"><span>Cuerpo</span>
+              <div class="spec-dots"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i></div>
+            </div>
+          </div>
+          <div class="lata-price">
+            <span class="price-bs">Bs. 10</span>
+            <span class="price-unit">/ lata</span>
+          </div>
+          <div class="lata-carnival-tag">🎭 La del Pepino · La de Siempre</div>
+        </div>
+        <!-- LATA GOLD -->
+        <div class="lata-card featured" id="lata-2" style="--ac:#FFD700">
+          <div class="lata-ribbon hot">🎭 Edición Carnaval</div>
+          <div class="lata-img-wrap">
+            <div class="lata-glow" style="--gc:#ffaa00"></div>
+            <img src="assets/lata_gold.png" alt="Paceña Gold Lata" class="lata-img"/>
+          </div>
+          <h3>Paceña Gold</h3>
+          <div class="lata-type">Premium Gold Lager · 473ml</div>
+          <div class="lata-specs">
+            <div class="lata-spec"><span>Alcohol</span><strong>5.5%</strong></div>
+            <div class="lata-spec"><span>Amargor</span>
+              <div class="spec-dots"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i><i class="dot"></i></div>
+            </div>
+            <div class="lata-spec"><span>Cuerpo</span>
+              <div class="spec-dots"><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot on"></i><i class="dot"></i></div>
+            </div>
+          </div>
+          <div class="lata-price">
+            <span class="price-bs">Bs. 13</span>
+            <span class="price-unit">/ lata</span>
+          </div>
+          <div class="lata-carnival-tag">🎊 La del Carnaval · Edición Especial</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARNAVAL BANNER -->
+  <div class="carnaval-banner">
+    <img src="assets/carnival_banner.png" alt="Carnaval Paceño"/>
+    <div class="carnaval-banner-overlay">
+      <h2>🎭 PACEÑA ES CARNAVAL 🎭</h2>
+      <p>La cerveza oficial de la fiesta más grande de Bolivia</p>
+    </div>
+  </div>
+
+  <!-- CARNAVAL -->
+  <section class="section carnaval-sec" id="carnaval">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge" style="--bc:#FF2E3B">🎊 Fiesta</div>
+        <h2 class="section-title">Paceña en el <span class="grad-red">Carnaval</span></h2>
+        <p class="section-sub">Donde hay carnaval, hay Paceña en lata bien helada</p>
+      </div>
+      <div class="carnaval-grid">
+        <div class="carn-card big" id="carn-1" style="background:linear-gradient(135deg,rgba(255,46,59,.15),rgba(89,49,137,.15))">
+          <div class="carn-emoji">🤡</div>
+          <h3>La Gran Pepinada</h3>
+          <p>Miles de pepinos invaden las calles con Paceña en mano. El Pepino con su traje de rombos y máscara blanca no sale sin su latita helada.</p>
+          <div class="carn-tag">Paceña Original x24 · <strong>Bs. 220</strong></div>
+        </div>
+        <div class="carn-card" id="carn-2">
+          <div class="carn-emoji">😈</div>
+          <h3>Diablada</h3>
+          <p>Las máscaras del diablo danzan al ritmo de la cerveza. Después de bailar, ¡nada como una Paceña Gold bien helada!</p>
+          <div class="carn-tag">Favorita: Gold</div>
+        </div>
+        <div class="carn-card" id="carn-3">
+          <div class="carn-emoji">💃</div>
+          <h3>Morenada</h3>
+          <p>La danza más masiva del carnaval. Trajes pesados, pasos sincronizados y Paceña Original para refrescarse.</p>
+          <div class="carn-tag">Favorita: Original</div>
+        </div>
+        <div class="carn-card" id="carn-4">
+          <div class="carn-emoji">🥾</div>
+          <h3>Caporales</h3>
+          <p>Botas, cascabeles y acrobacias. Energía al máximo con una Paceña Gold para celebrar.</p>
+          <div class="carn-tag">Favorita: Gold</div>
+        </div>
+        <div class="carn-card" id="carn-5">
+          <div class="carn-emoji">🎭</div>
+          <h3>Entrada Folclórica</h3>
+          <p>Todas las fraternidades desfilan con orgullo. Paceña acompaña cada paso y cada brindis del recorrido.</p>
+          <div class="carn-tag">Favorita: Original</div>
+        </div>
+        <div class="carn-card big" id="carn-6" style="background:linear-gradient(135deg,rgba(255,215,0,.15),rgba(15,180,189,.15))">
+          <div class="carn-emoji">🎊</div>
+          <h3>Ch'alla con Paceña</h3>
+          <p>La ch'alla carnavalera se hace con Paceña. Se agradece a la Pachamama y se brinda por la alegría, la abundancia y la familia.</p>
+          <div class="carn-tag">Pack Mixto x12 · <strong>Bs. 130</strong></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COLOR BANDS -->
+  <div class="color-bands">
+    <div class="band" style="--c:#FF2E3B"></div>
+    <div class="band" style="--c:#FFD700"></div>
+    <div class="band" style="--c:#0FB4BD"></div>
+    <div class="band" style="--c:#27F543"></div>
+    <div class="band" style="--c:#593189"></div>
+  </div>
+
+  <!-- PEPINO -->
+  <section class="section pepino-sec" id="pepino">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge" style="--bc:#27F543">🤡 Ícono</div>
+        <h2 class="section-title">El <span class="grad-green">Pepino</span> y su Paceña</h2>
+        <p class="section-sub">No existe Pepino sin su lata de Paceña. ¡Imposible!</p>
+      </div>
+      <div class="pepino-layout">
+        <div class="pepino-img-side">
+          <div class="pepino-frame">
+            <img src="assets/pepino_character.png" alt="El Pepino" class="pepino-img"/>
+            <div class="pepino-float">🍺 ¡Salud!</div>
+            <div class="pepino-confetti c1">🎊</div>
+            <div class="pepino-confetti c2">⭐</div>
+            <div class="pepino-confetti c3">🎭</div>
+          </div>
+        </div>
+        <div class="pepino-info-side">
+          <div class="pepino-fact" id="pf-1">
+            <div class="pf-icon">🤡</div>
+            <div><h3>El Rey del Carnaval</h3><p>El Pepino es el personaje estrella. Con su traje de rombos multicolores, máscara blanca y sombrero cónico, recorre La Paz regalando alegría.</p></div>
+          </div>
+          <div class="pepino-fact" id="pf-2">
+            <div class="pf-icon">🍺</div>
+            <div><h3>Siempre con su Paceña</h3><p>En una mano la serpentina, en la otra la Paceña en lata. Es la tradición que se pasa de generación en generación.</p></div>
+          </div>
+          <div class="pepino-fact" id="pf-3">
+            <div class="pf-icon">🎨</div>
+            <div><h3>Colores Carnavaleros</h3><p>Rojo, amarillo, verde, violeta y celeste — los colores del traje del Pepino son los mismos que celebra Paceña.</p></div>
+          </div>
+          <div class="pepino-fact" id="pf-4">
+            <div class="pf-icon">📅</div>
+            <div><h3>Domingo de Tentación</h3><p>El último día del carnaval, la Gran Pepinada inunda las calles. Miles de Pepinos brindando con Paceña en lata.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMBOS -->
+  <section class="section combos-sec" id="combo">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-badge" style="--bc:#0FB4BD">🎊 Ofertas</div>
+        <h2 class="section-title">Combos <span class="grad-teal">Carnavaleros</span></h2>
+        <p class="section-sub">Packs especiales para la fiesta más grande de Bolivia</p>
+      </div>
+      <div class="combos-grid">
+        <div class="combo-card" id="combo-1">
+          <div class="combo-top" style="background:linear-gradient(135deg,#FFD700,#ffaa00)">
+            <span class="combo-emoji">🍺</span>
+            <h3>Pack Pepino</h3>
+          </div>
+          <div class="combo-body">
+            <ul>
+              <li>12 latas Paceña Original 473ml</li>
+              <li>1 sombrero de Pepino 🎩</li>
+              <li>Serpentinas de regalo</li>
+            </ul>
+            <div class="combo-price">
+              <span class="combo-old">Bs. 140</span>
+              <span class="combo-new">Bs. 115</span>
+            </div>
+            <button class="btn btn-golden combo-btn">¡Lo Quiero!</button>
+          </div>
+        </div>
+        <div class="combo-card best" id="combo-2">
+          <div class="combo-best-tag">🏆 MÁS VENDIDO</div>
+          <div class="combo-top" style="background:linear-gradient(135deg,#FF2E3B,#593189)">
+            <span class="combo-emoji">🎭</span>
+            <h3>Pack Carnaval</h3>
+          </div>
+          <div class="combo-body">
+            <ul>
+              <li>12 latas Paceña Original 473ml</li>
+              <li>12 latas Paceña Gold 473ml</li>
+              <li>1 máscara carnavalera 🎭</li>
+              <li>Confetti y serpentinas</li>
+              <li>Cooler bag Paceña</li>
+            </ul>
+            <div class="combo-price">
+              <span class="combo-old">Bs. 290</span>
+              <span class="combo-new">Bs. 235</span>
+            </div>
+            <button class="btn btn-golden combo-btn">¡Lo Quiero!</button>
+          </div>
+        </div>
+        <div class="combo-card" id="combo-3">
+          <div class="combo-top" style="background:linear-gradient(135deg,#FFD700,#ffaa00)">
+            <span class="combo-emoji">👑</span>
+            <h3>Pack Gold</h3>
+          </div>
+          <div class="combo-body">
+            <ul>
+              <li>24 latas Paceña Gold 473ml</li>
+              <li>1 cooler bag dorado</li>
+              <li>Vasos Paceña Gold de regalo</li>
+            </ul>
+            <div class="combo-price">
+              <span class="combo-old">Bs. 320</span>
+              <span class="combo-new">Bs. 270</span>
+            </div>
+            <button class="btn btn-golden combo-btn">¡Lo Quiero!</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESPONSABILIDAD -->
+  <section class="section edad-sec" id="edad">
+    <div class="container edad-container">
+      <div class="edad-graphic">🍺</div>
+      <h2>Bebe con <span class="grad-yellow">Responsabilidad</span></h2>
+      <p>Paceña promueve el consumo responsable. Debes ser mayor de 18 años. Si tomas, no manejes. ¡Disfruta el carnaval de forma segura!</p>
+      <div class="edad-tags">
+        <span class="edad-tag">+18</span>
+        <span class="edad-tag">No manejes</span>
+        <span class="edad-tag">Con moderación</span>
+        <span class="edad-tag">🎭 Disfruta seguro</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">🍺 PACEÑA</div>
+          <p>La cerveza del carnaval boliviano. Tradición en cada lata desde 1886.</p>
+          <div class="footer-colors">
+            <span style="background:#FF2E3B"></span><span style="background:#FFD700"></span>
+            <span style="background:#0FB4BD"></span><span style="background:#27F543"></span>
+            <span style="background:#593189"></span>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Latas</h4>
+          <ul><li><a href="#latas">Paceña Original</a></li><li><a href="#latas">Paceña Gold</a></li></ul>
+        </div>
+        <div class="footer-links">
+          <h4>Carnaval</h4>
+          <ul><li><a href="#carnaval">Pepinada</a></li><li><a href="#carnaval">Diablada</a></li><li><a href="#carnaval">Morenada</a></li><li><a href="#combo">Combos</a></li></ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Entérate de promos carnavaleras</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="tu@correo.com" id="newsletter-email"/>
+            <button id="newsletter-btn">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Cervecería Boliviana Nacional · Paceña® · La Paz, Bolivia · <span style="color:#FFD700">¡Viva el Carnaval! 🎭</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" aria-label="Volver arriba">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
